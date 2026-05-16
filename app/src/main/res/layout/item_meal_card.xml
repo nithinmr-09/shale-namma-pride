@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:cardCornerRadius="24dp"
+    app:cardElevation="2dp"
+    android:layout_margin="16dp"
+    app:cardBackgroundColor="#FFF9F0"> <!-- Soft background color -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Day Name (e.g., Monday) -->
+        <TextView
+            android:id="@+id/tvDayName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Monday"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#E65100" />
+
+        <!-- "Today's Menu" Label -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/today_menu"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#5D4037"
+            android:layout_marginTop="4dp" />
+
+        <!-- Meal Photo -->
+        <ImageView
+            android:id="@+id/imgMeal"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:scaleType="centerCrop"
+            android:src="@drawable/my_picture"
+            android:layout_marginTop="16dp"
+            android:background="#EEEEEE"
+            app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Medium" />
+
+        <!-- Menu Items List -->
+        <TextView
+            android:id="@+id/tvMealMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Item details here..."
+            android:textSize="18sp"
+            android:layout_marginTop="20dp"
+            android:textColor="#4E342E"
+            android:lineSpacingExtra="8dp" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,147 @@
+<resources>
+    <string name="app_name">ಶಾಲೆ ನಮ್ಮ ಹೆಮ್ಮೆ</string>
+    <string name="welcome_msg">ಶಾಲೆ ನಮ್ಮ ಹೆಮ್ಮೆಗೆ ಸುಸ್ವಾಗತ</string>
+    <string name="welcome_msg_kn">Welcome to Shale Namma Pride</string>
+
+    <string name="title_home">ಹೋಮ್</string>
+    <string name="title_gallery">ಸೌಲಭ್ಯಗಳ ಪ್ರವಾಸ</string>
+    <string name="title_feedback">ಅಭಿಪ್ರಾಯ</string>
+
+    <string name="daily_meal">ಇಂದಿನ ಮೆನು ಅಪ್‌ಡೇಟ್</string>
+    <string name="today_menu">ಇಂದಿನ ಮೆನು</string>
+    <string name="meal_menu_hint">ಇಂದಿನ ಮೆನು</string>
+    <string name="student_stars">ವಿದ್ಯಾರ್ಥಿ ತಾರೆಗಳು</string>
+    <string name="feedback_box">ಅಭಿಪ್ರಾಯ ಪೆಟ್ಟಿಗೆ</string>
+
+    <string name="anonymous">ಅನಾಮಧೇಯವಾಗಿ ಸಲ್ಲಿಸಿ</string>
+    <string name="submit">ಸಲ್ಲಿಸು</string>
+    <string name="language_toggle">English / ಕನ್ನಡ / हिंदी</string>
+
+    <string name="facility_labs">ವಿಜ್ಞಾನ ಪ್ರಯೋಗಾಲಯ</string>
+    <string name="facility_library">ಗ್ರಂಥಾಲಯ</string>
+    <string name="facility_toilets">ನೈರ್ಮಲ್ಯ ಸೌಲಭ್ಯಗಳು</string>
+
+    <string name="update_meal">ಊಟದ ಅಪ್ಡೇಟ್</string>
+    <string name="class_timetable">ತರಗತಿ ವೇಳಾಪಟ್ಟಿ</string>
+    <string name="meal_timetable">ಊಟದ ವೇಳಾಪಟ್ಟಿ</string>
+    <string name="faculty">ಅಧ್ಯಾಪಕರು</string>
+
+    <string name="login_email_hint">ಇಮೇಲ್</string>
+    <string name="login_password_hint">ಪಾಸ್‌ವರ್ಡ್</string>
+    <string name="btn_login">ಲಾಗಿನ್</string>
+    <string name="new_user_register">ಹೊಸಬರೇ? ಈಗ ನೋಂದಾಯಿಸಿ</string>
+    <string name="create_account">ಖಾತೆಯನ್ನು ರಚಿಸಿ</string>
+    <string name="full_name_hint">ಪೂರ್ಣ ಹೆಸರು</string>
+    <string name="i_am_a">ನಾನು ಒಬ್ಬ:</string>
+    <string name="btn_register">ನೋಂದಾಯಿಸಿ</string>
+
+    <!-- Faculty Strings -->
+    <string name="faculty_1_name">ನವದೀಪ್ ಜಿ</string>
+    <string name="faculty_1_des">ಶಾಲೆಯ ಪ್ರಾಂಶುಪಾಲರು ಹಾಗೂ ಗಣಿತ ಶಿಕ್ಷಕರು</string>
+    <string name="faculty_1_qual">ಬಿ.ಎಸ್‌ಸಿ, ಎಂ.ಎಸ್‌ಸಿ, ಬಿ.ಎಡ್</string>
+    <string name="faculty_2_name">ಕೃಷ್ಣ</string>
+    <string name="faculty_2_des">ಇಂಗ್ಲಿಷ್ ಶಿಕ್ಷಕರು</string>
+    <string name="faculty_2_qual">ಎಂ.ಎ ಇಂಗ್ಲಿಷ್, ಬಿ.ಎಡ್</string>
+    <string name="faculty_3_name">ರಘು</string>
+    <string name="faculty_3_des">ಭೌತಶಾಸ್ತ್ರ ಶಿಕ್ಷಕರು</string>
+    <string name="faculty_3_qual">ಬಿ.ಎಸ್‌ಸಿ ಫಿಸಿಕ್ಸ್, ಬಿ.ಎಡ್</string>
+    <string name="faculty_4_name">ರೇವನ್</string>
+    <string name="faculty_4_des">ರಸಾಯನಶಾಸ್ತ್ರ ಶಿಕ್ಷಕರು</string>
+    <string name="faculty_4_qual">ಎಂ.ಎಸ್‌ಸಿ ಕೆಮಿಸ್ಟ್ರಿ, ಬಿ.ಎಡ್</string>
+    <string name="faculty_5_name">ನಿತಿನ್ ಎಂ ಆರ್</string>
+    <string name="faculty_5_des">ಜೀವಶಾಸ್ತ್ರ ಶಿಕ್ಷಕರು</string>
+    <string name="faculty_5_qual">ಎಂ.ಎಸ್‌ಸಿ ಬಯಾಲಜಿ, ಬಿ.ಎಡ್</string>
+    <string name="faculty_6_name">ನವೀನ್ ಎಂ</string>
+    <string name="faculty_6_des">ಸಮಾಜ ವಿಜ್ಞಾನ ಶಿಕ್ಷಕರು</string>
+    <string name="faculty_6_qual">ಎಂ.ಎ ಹಿಸ್ಟರಿ, ಬಿ.ಎಡ್</string>
+    <string name="faculty_7_name">ಯೋಗೇಶ್ ಯಾದವ್</string>
+    <string name="faculty_7_des">ದೈಹಿಕ ಶಿಕ್ಷಣ ಶಿಕ್ಷಕರು</string>
+    <string name="faculty_7_qual">ಬಿ.ಪಿ.ಎಡ್</string>
+    <string name="faculty_8_name">ಸಾಕ್ಷಿ</string>
+    <string name="faculty_8_des">ಗಣಕಯಂತ್ರ ಶಿಕ್ಷಕರು</string>
+    <string name="faculty_8_qual">ಬಿಸಿಎ, ಗಣಕ ವಿಜ್ಞಾನ ಡಿಪ್ಲೊಮಾ</string>
+    <string name="faculty_9_name">ಮೇಘಾ</string>
+    <string name="faculty_9_des">ಕನ್ನಡ ಶಿಕ್ಷಕರು</string>
+    <string name="faculty_9_qual">ಬಿ.ಎ ಕನ್ನಡ, ಬಿ.ಎಡ್</string>
+    <string name="faculty_10_name">ಪಲ್ಲವಿ</string>
+    <string name="faculty_10_des">ಹಿಂದಿ ಶಿಕ್ಷಕರು</string>
+    <string name="faculty_10_qual">ಎಂ.ಎ ಹಿಂದಿ, ಬಿ.ಎಡ್</string>
+
+    <!-- Lab & Library -->
+    <string name="physics_lab">ಭೌತಶಾಸ್ತ್ರ ಪ್ರಯೋಗಾಲಯ</string>
+    <string name="physics_items">• ವೋಲ್ಟ್ ಮೀಟರ್\n• ಅಮ್ಮೀಟರ್\n• ವಿದ್ಯುತ್ ಬಲ್ಬ್ ಗಳು\n• ಬ್ಯಾಟರಿಗಳು\n• ಮ್ಯಾಗ್ನೆಟ್ ಗಳು\n• ಸ್ಪ್ರಿಂಗ್ ಬ್ಯಾಲೆನ್ಸ್\n• ಮೀಟರ್ ಸ್ಕೇಲ್\n• ಪ್ರಿಸ್ಮ್\n• ಕಾನ್ವೆಕ್ಸ್ ಲೆನ್ಸ್\n• ಕಾನ್ಕೇವ್ ಲೆನ್ಸ್\n• ಸ್ಟಾಪ್ ವಾಚ್\n• ಥರ್ಮಾಮೀಟರ್</string>
+    <string name="chemistry_lab">ರಸಾಯನಶಾಸ್ತ್ರ ಪ್ರಯೋಗಾಲಯ</string>
+    <string name="chemistry_items">• ಟೆಸ್ಟ್ ಟ್ಯೂಬ್ ಗಳು\n• ಬೀಕರ್ ಗಳು\n• ಕೋನಿಕಲ್ ಫ್ಲಾಸ್ಕ್ ಗಳು\n• ಮೆಜರಿಂಗ್ ಸಿಲಿಂಡರ್\n• ಫನಲ್\n• ಡ್ರಾಪರ್\n• ಲಿಟ್ಮಸ್ ಪೇಪರ್\n• ಸ್ಪಿರಿಟ್ ಲ್ಯಾಂಪ್\n• ಗ್ಲಾಸ್ ರಾಡ್\n• ಕೆಮಿಕಲ್ ಬಾಟಲ್ ಗಳು\n• pH ಪೇಪರ್\n• ಸುರಕ್ಷತಾ ಕೈಗವಸುಗಳು\n• ಸುರಕ್ಷತಾ ಕನ್ನಡಕಗಳು</string>
+    <string name="biology_lab">ಜೀವಶಾಸ್ತ್ರ ಪ್ರಯೋಗಾಲಯ</string>
+    <string name="biology_items">• ಸೂಕ್ಷ್ಮದರ್ಶಕ (Microscope)\n• ಸ್ಲೈಡ್ ಮತ್ತು ಕವರ್ ಸ್ಲಿಪ್\n• ಮಾನವ ಅಸ್ಥಿಪಂಜರ ಮಾದರಿ\n• ಹೃದಯದ ಮಾದರಿ\n• ಸಸ್ಯ ಜೀವಕೋಶದ ಮಾದರಿ\n• ಪ್ರಾಣಿ ಜೀವಕೋಶದ ಮಾದರಿ\n• ಸ್ಲೈಡ್ ಬಾಟಲ್ ಗಳು\n• ಭೂತಗನ್ನಡಿ\n• ಮಾನವ ದೇಹದ ಚಾರ್ಟ್ ಗಳು\n• ಸಸ್ಯಗಳ ಚಾರ್ಟ್ ಗಳು</string>
+    <string name="safety_furniture">ಸುರಕ್ಷತೆ ಮತ್ತು ಪೀಠೋಪಕರಣಗಳು</string>
+    <string name="safety_items">• ಲ್ಯಾಬ್ ಟೇಬಲ್ ಗಳು\n• ಲ್ಯಾಬ್ ಕುರ್ಚಿಗಳು/ಸ್ಟೂಲ್ ಗಳು\n• ಪ್ರಥಮ ಚಿಕಿತ್ಸಾ ಪೆಟ್ಟಿಗೆ\n• ಅಗ್ನಿಶಾಮಕ ಉಪಕರಣ\n• ನೀರಿನ ಸಿಂಕ್\n• ಸ್ಟೋರೇಜ್ ಕ್ಯಾಬಿನೆಟ್ ಗಳು\n• ವೈಟ್ ಬೋರ್ಡ್\n• ಕಸದ ಬುಟ್ಟಿ\n• ಲ್ಯಾಬ್ ಕೋಟ್ ಗಳು / ಏಪ್ರನ್ ಗಳು</string>
+
+    <string name="subject_books_title">ವಿಷಯ ಪುಸ್ತಕಗಳು ಮತ್ತು ಸಾಮಗ್ರಿಗಳು</string>
+    <string name="subject_books_items">• ಪಠ್ಯಪುಸ್ತಕಗಳು (ಕನ್ನಡ, ಇಂಗ್ಲಿಷ್, ಹಿಂದಿ)\n• ಗಣಿತ ಅಭ್ಯಾಸ ಪುಸ್ತಕಗಳು\n• ವಿಜ್ಞಾನ ಲ್ಯಾಬ್ ಕೈಪಿಡಿಗಳು\n• ಸಮಾಜ ವಿಜ್ಞಾನ ಭೂಪಟಗಳು\n• ಚಿತ್ರಕಲೆ ಮತ್ತು ಕಲಾ ಸಾಮಗ್ರಿಗಳು\n• ದೈಹಿಕ ಶಿಕ್ಷಣ ಮಾರ್ಗದರ್ಶಿಗಳು</string>
+    <string name="story_books_title">ಕಥೆ ಪುಸ್ತಕಗಳು ಮತ್ತು ಸಾಹಿತ್ಯ</string>
+    <string name="story_books_items">• ಪಂಚತಂತ್ರ ಕಥೆಗಳು\n• ಜಾತಕ ಕಥೆಗಳು\n• ಮಹಾನ್ ನಾಯಕರ ಜೀವನಚರಿತ್ರೆಗಳು\n• ಕನ್ನಡ ಸಾಹಿತ್ಯ\n• ಮಕ್ಕಳ ನಿಯತಕಾಲಿಕೆಗಳು (ಬಾಲಮಂಗಳ, ಇತ್ಯಾದಿ)\n• ನೀತಿಕಥೆಗಳ ಸಂಗ್ರಹ\n• ಕರ್ನಾಟಕದ ಜಾನಪದ ಕಥೆಗಳು</string>
+    <string name="class_ref_title">ತರಗತಿವಾರು ಉಲ್ಲೇಖ ವಿಭಾಗ</string>
+    <string name="class_1_5_books">• ತರಗತಿ 1-5: ಚಿತ್ರ ಪುಸ್ತಕಗಳು, ವರ್ಣಮಾಲೆ ಚಾರ್ಟ್ ಗಳು, ಮೂಲ ಕಥೆಗಳು</string>
+    <string name="class_6_7_books">• ತರಗತಿ 6-7: ಹರಿಕಾರ ವಿಜ್ಞಾನ, ಇತಿಹಾಸದ ಕಥೆಗಳು, ವ್ಯಾಕರಣ</string>
+    <string name="class_8_10_books">• ತರಗತಿ 8-10: ಸುಧಾರಿತ ಗಣಿತ, ಸ್ಪರ್ಧಾತ್ಮಕ ಪರೀಕ್ಷಾ ಮಾರ್ಗದರ್ಶಿಗಳು, ಇಂಗ್ಲಿಷ್ ಕ್ಲಾಸಿಕ್ಸ್</string>
+    <string name="hygiene_items_list">• ಶುದ್ಧ ಕುಡಿಯುವ ನೀರಿನ ಸೌಲಭ್ಯ\n• ಹುಡುಗರು ಮತ್ತು ಹುಡುಗಿಯರಿಗೆ ಪ್ರತ್ಯೇಕ ಶೌಚಾಲಯಗಳು\n• ಕೈ ತೊಳೆಯುವ ಬೇಸಿನ್\n• ಸೋಪು ಮತ್ತು ಹ್ಯಾಂಡ್ ಸ್ಯಾನಿಟೈಸರ್\n• ಪ್ರತಿ ತರಗತಿಯಲ್ಲಿ ಕಸದ ಬುಟ್ಟಿಗಳು\n• ನಿಯಮಿತ ತರಗತಿ ಶುಚಿಗೊಳಿಸುವಿಕೆ\n• ಶುದ್ಧ ಆಟದ ಮೈದಾನ\n• ತ್ಯಾಜ್ಯ ವಿಲೇವಾರಿ ವ್ಯವಸ್ಥೆ\n• ಪ್ರಥಮ ಚಿಕಿತ್ಸಾ ಪೆಟ್ಟಿಗೆ\n• ತರಗತಿಗಳಲ್ಲಿ ಸರಿಯಾದ ಗಾಳಿ ಬೆಳಕಿನ ವ್ಯವಸ್ಥೆ\n• ಶುದ್ಧ ಮಧ್ಯಾಹ್ನದ ಊಟದ ಪ್ರದೇಶ\n• ಸ್ಯಾನಿಟರಿ ನ್ಯಾಪ್ಕಿನ್ ವಿಲೇವಾರಿ ಘಟಕ\n• ವಾಶ್ ರೂಮ್ ಕ್ಲೀನಿಂಗ್ ಸಿಬ್ಬಂದಿ\n• ಒಳಚರಂಡಿ ಸೌಲಭ್ಯ\n• ಶುದ್ಧ ಶಾಲಾ ಆವರಣ\n• ನೈರ್ಮಲ್ಯದ ಬಗ್ಗೆ ಜಾಗೃತಿ ಪೋಸ್ಟರ್ ಗಳು\n• ಆರೋಗ್ಯ ತಪಾಸಣಾ ಸೌಲಭ್ಯ\n• RO ನೀರು ಶುದ್ಧೀಕರಣ ಯಂತ್ರ\n• ನಿಯಮಿತ ಕೀಟ ನಿಯಂತ್ರಣ\n• ನೈರ್ಮಲ್ಯ ಮೇಲ್ವಿಚಾರಣಾ ಸಮಿತಿ</string>
+
+    <string name="view_feedbacks">ಅಭಿಪ್ರಾಯಗಳನ್ನು ವೀಕ್ಷಿಸಿ</string>
+
+    <!-- Meal Menu Strings (Updated Bulleted) -->
+    <string name="meal_mon">• ಅನ್ನ\n• ಸಾಂಬಾರ್\n• ಬೇಯಿಸಿದ ಮೊಟ್ಟೆ\n(ಸಮಯ: ಮಧ್ಯಾಹ್ನ 12:30 - 1:00)\nತರಕಾರಿ: ಕ್ಯಾರೆಟ್, ಬೀನ್ಸ್, ಟೊಮೆಟೊ, ಈರುಳ್ಳಿ</string>
+    <string name="meal_tue">• ತರಕಾರಿ ಕಿಚಡಿ\n• ಚಟ್ನಿ\n(ಸಮಯ: ಮಧ್ಯಾಹ್ನ 12:30 - 1:00)\nತರಕಾರಿ: ಆಲೂಗಡ್ಡೆ, ಬಟಾಣಿ, ಕ್ಯಾರೆಟ್</string>
+    <string name="meal_wed">• ಅನ್ನ\n• ತರಕಾರಿ ಸಾಂಬಾರ್\n• ಮೊಸರು\n(ಸಮಯ: ಮಧ್ಯಾಹ್ನ 12:30 - 1:00)\nತರಕಾರಿ: ನುಗ್ಗೇಕಾಯಿ, ಬದನೆಕಾಯಿ, ಟೊಮೆಟೊ</string>
+    <string name="meal_thu">• ಬಿಸಿಬೇಳೆ ಬಾತ್\n(ಸಮಯ: ಮಧ್ಯಾಹ್ನ 12:30 - 1:00)\nತರಕಾರಿ: ಬೀನ್ಸ್, ಕ್ಯಾರೆಟ್, ಕ್ಯಾಪ್ಸಿಕಂ</string>
+    <string name="meal_fri">• ಅನ್ನ\n• ಬೇಳೆ ಸಾರು\n• ಪಲ್ಯ\n(ಸಮಯ: ಮಧ್ಯಾಹ್ನ 12:30 - 1:00)\nತರಕಾರಿ: ಎಲೆಕೋಸು, ಬೀಟ್ರೂಟ್, ಈರುಳ್ಳಿ</string>
+    <string name="meal_sat">• ತರಕಾರಿ ಪಲಾವ್\n• ರೈತ\n(ಸಮಯ: ಮಧ್ಯಾಹ್ನ 12:30 - 1:00)\nತರಕಾರಿ: ಕ್ಯಾರೆಟ್, ಬಟಾಣಿ, ಬೀನ್ಸ್, ಸೌತೆಕಾಯಿ</string>
+
+    <string name="day_mon">ಸೋಮವಾರ</string>
+    <string name="day_tue">ಮಂಗಳವಾರ</string>
+    <string name="day_wed">ಬುಧವಾರ</string>
+    <string name="day_thu">ಗುರುವಾರ</string>
+    <string name="day_fri">ಶುಕ್ರವಾರ</string>
+    <string name="day_sat">ಶನಿವಾರ</string>
+
+    <string name="meal_milk">ಬೆಳಿಗ್ಗೆ 10:00: ಹಾಲು</string>
+    <string name="meal_egg">ಮೊಟ್ಟೆ (ವಿಶೇಷ)</string>
+    <string name="update_meal_title">ದೈನಂದಿನ ಊಟದ ಫೋಟೋ ಅಪ್‌ಡೇಟ್ ಮಾಡಿ</string>
+    <string name="btn_capture">ಫೋಟೋ ತೆಗೆಯಿರಿ</string>
+    <string name="btn_upload">ಸರ್ವರ್‌ಗೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ</string>
+    <string name="weekly_meal_title">ವಾರದ ಊಟದ ಮೆನು (ಪಿಎಂ ಪೋಷಣ್)</string>
+    <string name="menu_details_label">ಮೆನು ವಿವರಗಳು</string>
+    <string name="meal_footer_note">* ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ 10:00 ಗಂಟೆಗೆ ಹಾಲು ನೀಡಲಾಗುತ್ತದೆ.\n* ಮಂಗಳವಾರ, ಗುರುವಾರ ಮತ್ತು ಶನಿವಾರ ಮೊಟ್ಟೆಗಳನ್ನು ನೀಡಲಾಗುತ್ತದೆ.</string>
+
+    <!-- Student Stars -->
+    <string name="student_1_name">ರೋಹನ್ ಕುಮಾರ್</string>
+    <string name="student_1_ach">ಅಂತರಶಾಲಾ 100 ಮೀಟರ್ ಓಟದ ಸ್ಪರ್ಧೆಯಲ್ಲಿ ವಿಜೇತ</string>
+    <string name="student_2_name">ಪ್ರಿಯಾ ಎಸ್.</string>
+    <string name="student_2_ach">ವಾರದ ವಿದ್ಯಾರ್ಥಿ - ವಿಜ್ಞಾನ ಯೋಜನೆ</string>
+    <string name="student_3_name">ಆಕಾಶ್ ವಿ.</string>
+    <string name="student_3_ach">ಜೂನ್ ತಿಂಗಳಲ್ಲಿ ಪೂರ್ಣ ಹಾಜರಾತಿ</string>
+
+    <string name="timetable_title">ಸರ್ಕಾರಿ ಶಾಲೆಯ ವೇಳಾಪಟ್ಟಿ</string>
+    <string name="general_timings">ಶಾಲೆಯ ಸಾಮಾನ್ಯ ಸಮಯ</string>
+    <string name="time_label">ಸಮಯ</string>
+    <string name="activity_label">ಚಟುವಟಿಕೆ</string>
+    <string name="morning_assembly">ಬೆಳಗಿನ ಪ್ರಾರ್ಥನೆ</string>
+    <string name="short_break">ಅಲ್ಪ ವಿರಾಮ</string>
+    <string name="lunch_break">ಮಧ್ಯಾಹ್ನದ ಊಟದ ವಿರಾಮ</string>
+    <string name="period_1st">1ನೇ ಪಿರಿಯಡ್</string>
+    <string name="period_2nd">2ನೇ ಪಿರಿಯಡ್</string>
+    <string name="period_3rd">3ನೇ ಪಿರಿಯಡ್</string>
+    <string name="period_4th">4ನೇ ಪಿರಿಯಡ್</string>
+    <string name="period_5th">5ನೇ ಪಿರಿಯಡ್</string>
+    <string name="period_6th">6ನೇ ಪಿರಿಯಡ್</string>
+    <string name="period_7th">7ನೇ ಪಿರಿಯಡ್</string>
+    <string name="class_wise_timetable">ತರಗತಿವಾರು ವೇಳಾಪಟ್ಟಿ</string>
+    <string name="select_class_hint">ತರಗತಿಯನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="day_label">ದಿನ</string>
+
+    <string-array name="user_roles">
+        <item>ವಿದ್ಯಾರ್ಥಿ</item>
+        <item>ಪಾಲಕರು</item>
+        <item>ಶಿಕ್ಷಕರು</item>
+    </string-array>
+</resources>

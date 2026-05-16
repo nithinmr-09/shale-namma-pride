@@ -1,0 +1,132 @@
+<resources>
+    <string name="app_name">शाले-नम्मा प्राइड</string>
+    <string name="welcome_msg">शाले नम्मा प्राइड में आपका स्वागत है</string>
+    <string name="welcome_msg_kn">ಶಾಲೆ ನಮ್ಮ ಹೆಮ್ಮೆಗೆ ಸುಸ್ವಾಗತ</string>
+
+    <string name="title_home">होम</string>
+    <string name="title_gallery">सुविधा दौरा</string>
+    <string name="title_feedback">प्रतिक्रिया</string>
+
+    <string name="daily_meal">आज का मेनू अपडेट</string>
+    <string name="today_menu">आज का मेनू</string>
+    <string name="meal_menu_hint">आज का मेनू</string>
+    <string name="student_stars">छात्र सितारे</string>
+    <string name="feedback_box">प्रतिक्रिया बॉक्स</string>
+
+    <string name="anonymous">नाम गुप्त रखें</string>
+    <string name="submit">जमा करें</string>
+    <string name="language_toggle">English / ಕನ್ನಡ / हिंदी</string>
+
+    <string name="facility_labs">विज्ञान प्रयोगशाला</string>
+    <string name="facility_library">पुस्तकालय</string>
+    <string name="facility_toilets">स्वच्छता सुविधाएं</string>
+
+    <string name="update_meal">भोजन अपडेट</string>
+    <string name="class_timetable">कक्षा समय सारणी</string>
+    <string name="meal_timetable">भोजन समय सारणी</string>
+    <string name="faculty">शिक्षकगण</string>
+
+    <string name="login_email_hint">ईमेल</string>
+    <string name="login_password_hint">पासवर्ड</string>
+    <string name="btn_login">लॉगिन</string>
+    <string name="new_user_register">नए हैं? अभी रजिस्टर करें</string>
+    <string name="create_account">खाता बनाएं</string>
+    <string name="full_name_hint">पूरा नाम</string>
+    <string name="i_am_a">मैं हूँ एक:</string>
+    <string name="btn_register">रजिस्टर करें</string>
+
+    <!-- Meal Menu Strings (Hindi Bulleted) -->
+    <string name="meal_mon">• चावल\n• सांभर\n• उबला हुआ अंडा\n(दोपहर 12:30 - 1:00)\nसब्जियां: गाजर, बीन्स, टमाटर, प्याज</string>
+    <string name="meal_tue">• वेजीटेबल खिचड़ी\n• चटनी\n(दोपहर 12:30 - 1:00)\nसब्जियां: आलू, मटर, गाजर</string>
+    <string name="meal_wed">• चावल\n• वेजीटेबल सांभर\n• दही\n(दोपहर 12:30 - 1:00)\nसब्जियां: सहजन, बैंगन, टमाटर</string>
+    <string name="meal_thu">• बिसिबेले बाथ\n(दोपहर 12:30 - 1:00)\nसब्जियां: बीन्स, गाजर, शिमला मिर्च</string>
+    <string name="meal_fri">• चावल\n• दाल\n• पल्या\n(दोपहर 12:30 - 1:00)\nसब्जियां: गोभी, चुकंदर, प्याज</string>
+    <string name="meal_sat">• वेजीटेबल पुलाव\n• रायता\n(दोपहर 12:30 - 1:00)\nसब्जियां: गाजर, मटर, बीन्स, खीरा</string>
+
+    <string name="day_mon">सोमवार</string>
+    <string name="day_tue">मंगलवार</string>
+    <string name="day_wed">बुधवार</string>
+    <string name="day_thu">गुरुवार</string>
+    <string name="day_fri">शुक्रवार</string>
+    <string name="day_sat">शनिवार</string>
+
+    <!-- Lab & Library Strings ... -->
+    <string name="physics_lab">भौतिक विज्ञान प्रयोगशाला</string>
+    <string name="physics_items">• वोल्टमीटर\n• एमीटर\n• बिजली के बल्ब\n• बैटरी\n• चुंबक\n• स्प्रिंग बैलेंस\n• मीटर स्केल\n• प्रिज्म\n• उत्तल लेंस\n• अवतल लेंस\n• स्टॉपवॉच\n• थर्मामीटर</string>
+    <string name="chemistry_lab">रसायन विज्ञान प्रयोगशाला</string>
+    <string name="chemistry_items">• टेस्ट ट्यूब\n• बीकर\n• शंक्वाकार फ्लास्क\n• मापने वाला सिलेंडर\n• कीप\n• ड्रॉपर\n• लिटमस पेपर\n• स्पिरिट लैंप\n• कांच की छड़\n• रसायनों की बोतलें\n• पीएच पेपर\n• सुरक्षा दस्ताने\n• सुरक्षा चश्मा</string>
+    <string name="biology_lab">जीव विज्ञान प्रयोगशाला</string>
+    <string name="biology_items">• सूक्ष्मदर्शी\n• स्लाइड और कवर स्लिप\n• मानव कंकाल मॉडल\n• हृदय मॉडल\n• पादप कोशिका मॉडल\n• पशु कोशिका मॉडल\n• नमूना बोतलें\n• आवर्धक कांच\n• मानव शरीर के चार्ट\n• पौधों के चार्ट</string>
+    <string name="safety_furniture">सुरक्षा और फर्नीचर</string>
+    <string name="safety_items">• लैब टेबल\n• लैब कुर्सियाँ/स्टूल\n• प्राथमिक चिकित्सा बॉक्स\n• अग्निशामक यंत्र\n• पानी का सिंक\n• भंडारण अलमारियाँ\n• व्हाइट बोर्ड\n• डस्टबिन\n• लैब कोट / एप्रन</string>
+
+    <string name="subject_books_title">विषय पुस्तकें और सामग्री</string>
+    <string name="subject_books_items">• पाठ्यपुस्तकें (कन्नड़, अंग्रेजी, हिंदी)\n• गणित अभ्यास नियमावली\n• विज्ञान प्रयोगशाला नियमावली\n• सामाजिक विज्ञान एटलस\n• ड्राइंग और कला सामग्री\n• शारीरिक शिक्षा मार्गदर्शिकाएँ</string>
+    <string name="story_books_title">कहानी की किताबें और साहित्य</string>
+    <string name="story_books_items">• पंचतंत्र की कहानियाँ\n• जातक कथाएँ\n• महान नेताओं की जीवनियाँ\n• कन्नड़ साहित्य\n• बाल पत्रिकाएँ (बालमंगल, आदि)\n• नैतिक कहानी संग्रह\n• कर्नाटक की लोक कथाएँ</string>
+    <string name="class_ref_title">कक्षा-वार संदर्भ अनुभाग</string>
+    <string name="class_1_5_books">• कक्षा 1-5: चित्र पुस्तकें, वर्णमाला चार्ट, बुनियादी कहानियाँ</string>
+    <string name="class_6_7_books">• कक्षा 6-7: शुरुआती विज्ञान, इतिहास की कहानियाँ, व्याकरण</string>
+    <string name="class_8_10_books">• कक्षा 8-10: उन्नत गणित, प्रतियोगी परीक्षा गाइड, अंग्रेजी क्लासिक्स</string>
+
+    <string name="hygiene_items_list">• स्वच्छ पेयजल सुविधा\n• लड़कों और लड़कियों के लिए अलग शौचालय\n• हाथ धोने का बेसिन\n• साबुन और हैंड सैनिटाइजर\n• हर कक्षा में कूड़ेदान\n• नियमित कक्षा की सफाई\n• स्वच्छ खेल का मैदान\n• अपशिष्ट निपटान प्रणाली\n• प्राथमिक चिकित्सा बॉक्स\n• कक्षाओं में उचित वेंटिलेशन\n• स्वच्छ मध्याह्न भोजन क्षेत्र\n• सैनिटरी नैपकिन निपटान इकाई\n• वाशरूम सफाई कर्मचारी\n• जल निकासी सुविधा\n• स्वच्छ स्कूल परिसर\n• स्वच्छता पर जागरूकता पोस्टर\n• स्वास्थ्य जांच सुविधा\n• आरओ वाटर प्यूरीफायर\n• नियमित कीट नियंत्रण\n• स्वच्छता निगरानी समिति</string>
+
+    <string name="view_feedbacks">प्रतिक्रियाएँ देखें</string>
+
+    <!-- Faculty Strings -->
+    <string name="faculty_1_name">नवदीप जी</string>
+    <string name="faculty_1_des">प्रधानाचार्य और गणित शिक्षक</string>
+    <string name="faculty_1_qual">बी.एएससी, एम.एएससी, बी.एड</string>
+    <string name="faculty_2_name">कृष्णा</string>
+    <string name="faculty_2_des">अंग्रेजी शिक्षक</string>
+    <string name="faculty_2_qual">एम.ए अंग्रेजी, बी.एड</string>
+    <string name="faculty_3_name">रघु</string>
+    <string name="faculty_3_des">भौतिक विज्ञान शिक्षक</string>
+    <string name="faculty_3_qual">बी.एएससी भौतिकी, बी.एड</string>
+    <string name="faculty_4_name">रेवन</string>
+    <string name="faculty_4_des">रसायन विज्ञान शिक्षक</string>
+    <string name="faculty_4_qual">एम.एएससी रसायन विज्ञान, बी.एड</string>
+    <string name="faculty_5_name">नितिन एम आर</string>
+    <string name="faculty_5_des">जीव विज्ञान / विज्ञान शिक्षक</string>
+    <string name="faculty_5_qual">एम.एएससी जीव विज्ञान, बी.एड</string>
+    <string name="faculty_6_name">नवीन एम</string>
+    <string name="faculty_6_des">सामाजिक विज्ञान शिक्षक</string>
+    <string name="faculty_6_qual">एम.ए इतिहास, बी.एड</string>
+    <string name="faculty_7_name">योगेश यादव</string>
+    <string name="faculty_7_des">शारीरिक शिक्षा शिक्षक</string>
+    <string name="faculty_7_qual">बी.पी.एड</string>
+    <string name="faculty_8_name">साक्षी</string>
+    <string name="faculty_8_des">कंप्यूटर शिक्षक</string>
+    <string name="faculty_8_qual">बीसीए, कंप्यूटर विज्ञान में डिप्लोमा</string>
+    <string name="faculty_9_name">मेघा</string>
+    <string name="faculty_9_des">कन्नड़ शिक्षक</string>
+    <string name="faculty_9_qual">बी.ए कन्नड़, बी.एड</string>
+    <string name="faculty_10_name">पल्लवी</string>
+    <string name="faculty_10_des">हिंदी शिक्षक</string>
+    <string name="faculty_10_qual">एम.ए हिंदी, बी.एड</string>
+
+    <!-- Timetable Strings (Hindi) -->
+    <string name="timetable_title">सरकारी स्कूल की समय सारणी</string>
+    <string name="general_timings">स्कूल का सामान्य समय</string>
+    <string name="time_label">समय</string>
+    <string name="activity_label">गतिविधि</string>
+    <string name="morning_assembly">सुबह की सभा</string>
+    <string name="short_break">अल्प विराम</string>
+    <string name="lunch_break">दोपहर के भोजन का अवकाश</string>
+    <string name="period_1st">पहला पीरियड</string>
+    <string name="period_2nd">दूसरा पीरियड</string>
+    <string name="period_3rd">तीसरा पीरियड</string>
+    <string name="period_4th">चौथा पीरियड</string>
+    <string name="period_5th">पांचवां पीरियड</string>
+    <string name="period_6th">छठा पीरियड</string>
+    <string name="period_7th">सातवां पीरियड</string>
+    <string name="class_wise_timetable">कक्षा-वार समय सारणी</string>
+    <string name="select_class_hint">कक्षा चुनें</string>
+    <string name="day_label">दिन</string>
+
+    <string-array name="user_roles">
+        <item>छात्र</item>
+        <item>अभिभावक</item>
+        <item>शिक्षक</item>
+    </string-array>
+</resources>

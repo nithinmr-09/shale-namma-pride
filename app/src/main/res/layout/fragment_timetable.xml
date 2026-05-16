@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF9C4">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/timetable_title"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#E65100"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- School Daily Schedule (Timings) -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp"
+            android:layout_marginBottom="24dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/general_timings"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:textColor="#1B5E20"
+                    android:layout_marginBottom="8dp"/>
+
+                <TableLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:stretchColumns="1">
+
+                    <TableRow android:background="#E8F5E9" android:padding="4dp">
+                        <TextView android:text="@string/time_label" android:textStyle="bold" android:padding="4dp"/>
+                        <TextView android:text="@string/activity_label" android:textStyle="bold" android:padding="4dp"/>
+                    </TableRow>
+
+                    <TableRow><TextView android:text="9:45 - 10:00" android:padding="4dp"/><TextView android:text="@string/morning_assembly" android:padding="4dp"/></TableRow>
+                    <TableRow><TextView android:text="10:10 - 10:55" android:padding="4dp"/><TextView android:text="@string/period_1st" android:padding="4dp"/></TableRow>
+                    <TableRow><TextView android:text="10:55 - 11:40" android:padding="4dp"/><TextView android:text="@string/period_2nd" android:padding="4dp"/></TableRow>
+                    <TableRow android:background="#FFF3E0"><TextView android:text="11:40 - 11:50" android:padding="4dp" android:textStyle="italic"/><TextView android:text="@string/short_break" android:padding="4dp" android:textStyle="italic"/></TableRow>
+                    <TableRow><TextView android:text="11:50 - 12:35" android:padding="4dp"/><TextView android:text="@string/period_3rd" android:padding="4dp"/></TableRow>
+                    <TableRow><TextView android:text="12:35 - 1:20" android:padding="4dp"/><TextView android:text="@string/period_4th" android:padding="4dp"/></TableRow>
+                    <TableRow android:background="#FFEB3B"><TextView android:text="1:20 - 2:05" android:padding="4dp" android:textStyle="bold"/><TextView android:text="@string/lunch_break" android:padding="4dp" android:textStyle="bold"/></TableRow>
+                    <TableRow><TextView android:text="2:05 - 2:50" android:padding="4dp"/><TextView android:text="@string/period_5th" android:padding="4dp"/></TableRow>
+                    <TableRow><TextView android:text="2:50 - 3:35" android:padding="4dp"/><TextView android:text="@string/period_6th" android:padding="4dp"/></TableRow>
+                    <TableRow android:background="#FFF3E0"><TextView android:text="3:35 - 3:45" android:padding="4dp" android:textStyle="italic"/><TextView android:text="@string/short_break" android:padding="4dp" android:textStyle="italic"/></TableRow>
+                    <TableRow><TextView android:text="3:45 - 4:30" android:padding="4dp"/><TextView android:text="@string/period_7th" android:padding="4dp"/></TableRow>
+                </TableLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/class_wise_timetable"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#E65100"
+            android:layout_marginBottom="8dp"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/select_class_hint"
+            android:layout_marginBottom="16dp">
+
+            <AutoCompleteTextView
+                android:id="@+id/spinnerClassSelector"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none">
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="4dp"
+                android:layout_margin="4dp">
+
+                <TableLayout
+                    android:id="@+id/tableClassTimetable"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="8dp"
+                    android:divider="?android:attr/dividerHorizontal"
+                    android:showDividers="middle">
+
+                    <!-- Header Row -->
+                    <TableRow android:background="#FFE0B2" android:padding="8dp">
+                        <TextView android:text="@string/day_label" android:textStyle="bold" android:padding="8dp" android:minWidth="80dp"/>
+                        <TextView android:text="1st" android:textStyle="bold" android:padding="8dp" android:minWidth="80dp"/>
+                        <TextView android:text="2nd" android:textStyle="bold" android:padding="8dp" android:minWidth="80dp"/>
+                        <TextView android:text="3rd" android:textStyle="bold" android:padding="8dp" android:minWidth="80dp"/>
+                        <TextView android:text="4th" android:textStyle="bold" android:padding="8dp" android:minWidth="80dp"/>
+                        <TextView android:text="5th" android:textStyle="bold" android:padding="8dp" android:minWidth="80dp"/>
+                        <TextView android:text="6th" android:textStyle="bold" android:padding="8dp" android:minWidth="80dp"/>
+                        <TextView android:text="7th" android:textStyle="bold" android:padding="8dp" android:minWidth="80dp"/>
+                    </TableRow>
+
+                    <!-- Data Rows will be added programmatically -->
+                </TableLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </HorizontalScrollView>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

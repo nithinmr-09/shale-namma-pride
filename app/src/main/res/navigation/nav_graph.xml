@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_login">
+
+    <fragment
+        android:id="@+id/navigation_login"
+        android:name="com.example.shale_nammapride.ui.auth.LoginFragment"
+        android:label="Login"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_login_to_register"
+            app:destination="@id/navigation_register" />
+        <action
+            android:id="@+id/action_login_to_home"
+            app:destination="@id/navigation_home"
+            app:popUpTo="@id/navigation_login"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_register"
+        android:name="com.example.shale_nammapride.ui.auth.RegisterFragment"
+        android:label="Register"
+        tools:layout="@layout/fragment_register" />
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.example.shale_nammapride.ui.home.HomeFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_home_to_mealUpdate"
+            app:destination="@id/navigation_meal_update" />
+        <action
+            android:id="@+id/action_home_to_timetable"
+            app:destination="@id/navigation_timetable" />
+        <action
+            android:id="@+id/action_home_to_mealTimetable"
+            app:destination="@id/navigation_meal_timetable" />
+        <action
+            android:id="@+id/action_home_to_faculty"
+            app:destination="@id/navigation_faculty" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_gallery"
+        android:name="com.example.shale_nammapride.ui.gallery.GalleryFragment"
+        android:label="@string/title_gallery"
+        tools:layout="@layout/fragment_gallery">
+        <action
+            android:id="@+id/action_gallery_to_scienceLab"
+            app:destination="@id/navigation_science_lab" />
+        <action
+            android:id="@+id/action_gallery_to_library"
+            app:destination="@id/navigation_library" />
+        <action
+            android:id="@+id/action_gallery_to_hygiene"
+            app:destination="@id/navigation_hygiene" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_feedback"
+        android:name="com.example.shale_nammapride.ui.feedback.FeedbackFragment"
+        android:label="@string/title_feedback"
+        tools:layout="@layout/fragment_feedback">
+        <action
+            android:id="@+id/action_feedback_to_list"
+            app:destination="@id/navigation_feedback_list" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_meal_update"
+        android:name="com.example.shale_nammapride.ui.home.MealUpdateFragment"
+        android:label="Update Daily Meal" />
+
+    <fragment
+        android:id="@+id/navigation_timetable"
+        android:name="com.example.shale_nammapride.ui.timetable.TimetableFragment"
+        android:label="Timetable" />
+
+    <fragment
+        android:id="@+id/navigation_meal_timetable"
+        android:name="com.example.shale_nammapride.ui.timetable.MealTimetableFragment"
+        android:label="Meal Timetable" />
+
+    <fragment
+        android:id="@+id/navigation_faculty"
+        android:name="com.example.shale_nammapride.ui.faculty.FacultyFragment"
+        android:label="Faculty Details" />
+
+    <fragment
+        android:id="@+id/navigation_science_lab"
+        android:name="com.example.shale_nammapride.ui.facility.ScienceLabFragment"
+        android:label="Science Lab"
+        tools:layout="@layout/fragment_science_lab" />
+
+    <fragment
+        android:id="@+id/navigation_library"
+        android:name="com.example.shale_nammapride.ui.facility.LibraryFragment"
+        android:label="Library"
+        tools:layout="@layout/fragment_library" />
+
+    <fragment
+        android:id="@+id/navigation_hygiene"
+        android:name="com.example.shale_nammapride.ui.facility.HygieneFragment"
+        android:label="Hygiene Facilities"
+        tools:layout="@layout/fragment_hygiene" />
+
+    <fragment
+        android:id="@+id/navigation_feedback_list"
+        android:name="com.example.shale_nammapride.ui.feedback.FeedbackListFragment"
+        android:label="Given Feedback"
+        tools:layout="@layout/fragment_feedback_list" />
+</navigation>

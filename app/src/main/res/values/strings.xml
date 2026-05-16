@@ -1,0 +1,146 @@
+<resources>
+    <string name="app_name">Shale-Namma Pride</string>
+    <string name="welcome_msg">Welcome to Shale Namma Pride</string>
+    <string name="welcome_msg_kn">ಶಾಲೆ ನಮ್ಮ ಹೆಮ್ಮೆಗೆ ಸುಸ್ವಾಗತ</string>
+
+    <string name="title_home">Home</string>
+    <string name="title_gallery">Facility Tour</string>
+    <string name="title_feedback">Feedback</string>
+
+    <string name="daily_meal">Today\'s Menu Update</string>
+    <string name="today_menu">Today\'s Menu</string>
+    <string name="meal_menu_hint">Today\'s Menu</string>
+    <string name="student_stars">Student Stars</string>
+    <string name="feedback_box">Feedback Box</string>
+
+    <string name="anonymous">Submit Anonymously</string>
+    <string name="submit">Submit</string>
+    <string name="language_toggle">English / ಕನ್ನಡ / हिंदी</string>
+
+    <string name="facility_labs">Science Lab</string>
+    <string name="facility_library">Library</string>
+    <string name="facility_toilets">Hygiene Facilities</string>
+
+    <string name="update_meal">Update Meal</string>
+    <string name="class_timetable">Class Timetable</string>
+    <string name="meal_timetable">Meal Timetable</string>
+    <string name="faculty">Faculty</string>
+
+    <string name="login_email_hint">Email</string>
+    <string name="login_password_hint">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="new_user_register">New here? Register Now</string>
+    <string name="create_account">Create Account</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="i_am_a">I am a:</string>
+    <string name="btn_register">Register</string>
+
+    <!-- Faculty Strings -->
+    <string name="faculty_1_name">Navadeep G</string>
+    <string name="faculty_1_des">Principal &amp; Mathematics teacher</string>
+    <string name="faculty_1_qual">B.Sc, M.Sc, B.Ed</string>
+    <string name="faculty_2_name">Krishna</string>
+    <string name="faculty_2_des">English Teacher</string>
+    <string name="faculty_2_qual">M.A English, B.Ed</string>
+    <string name="faculty_3_name">Raghu</string>
+    <string name="faculty_3_des">Physics Teacher</string>
+    <string name="faculty_3_qual">B.Sc Physics, B.Ed</string>
+    <string name="faculty_4_name">Revan</string>
+    <string name="faculty_4_des">Chemistry Teacher</string>
+    <string name="faculty_4_qual">M.Sc Chemistry, B.Ed</string>
+    <string name="faculty_5_name">Nithin M R</string>
+    <string name="faculty_5_des">Biology / Science Teacher</string>
+    <string name="faculty_5_qual">M.Sc Biology, B.Ed</string>
+    <string name="faculty_6_name">Naveen M</string>
+    <string name="faculty_6_des">Social Science Teacher</string>
+    <string name="faculty_6_qual">M.A History, B.Ed</string>
+    <string name="faculty_7_name">Yogesh Yadav</string>
+    <string name="faculty_7_des">Physical Education Teacher</string>
+    <string name="faculty_7_qual">B.P.Ed</string>
+    <string name="faculty_8_name">Sakshi</string>
+    <string name="faculty_8_des">Computer Teacher</string>
+    <string name="faculty_8_qual">BCA, Diploma in Computer Science</string>
+    <string name="faculty_9_name">Megha</string>
+    <string name="faculty_9_des">Kannada Teacher</string>
+    <string name="faculty_9_qual">B.A Kannada, B.Ed</string>
+    <string name="faculty_10_name">Pallavi</string>
+    <string name="faculty_10_des">Hindi Teacher</string>
+    <string name="faculty_10_qual">M.A Hindi, B.Ed</string>
+
+    <!-- Lab & Library & Hygiene -->
+    <string name="physics_lab">Physics Lab</string>
+    <string name="physics_items">• Voltmeter\n• Ammeter\n• Electric Bulbs\n• Batteries\n• Magnets\n• Spring Balance\n• Meter Scale\n• Prism\n• Convex Lens\n• Concave Lens\n• Stopwatch\n• Thermometer</string>
+    <string name="chemistry_lab">Chemistry Lab</string>
+    <string name="chemistry_items">• Test Tubes\n• Beakers\n• Conical Flasks\n• Measuring Cylinder\n• Funnel\n• Dropper\n• Litmus Paper\n• Spirit Lamp\n• Glass Rod\n• Chemical Bottles\n• pH Paper\n• Safety Gloves\n• Safety Goggles</string>
+    <string name="biology_lab">Biology Lab</string>
+    <string name="biology_items">• Microscope\n• Slides and Cover Slips\n• Human Skeleton Model\n• Heart Model\n• Plant Cell Model\n• Animal Cell Model\n• Specimen Bottles\n• Magnifying Glass\n• Charts of Human Body\n• Charts of Plants</string>
+    <string name="safety_furniture">Safety &amp; Furniture</string>
+    <string name="safety_items">• Lab Tables\n• Lab Chairs/Stools\n• First Aid Box\n• Fire Extinguisher\n• Water Sink\n• Storage Cabinets\n• White Board\n• Dustbin\n• Lab Coats / Aprons</string>
+    <string name="subject_books_title">Subject Books &amp; Materials</string>
+    <string name="subject_books_items">• Textbooks (Kannada, English, Hindi)\n• Mathematics Practice Manuals\n• Science Lab Manuals\n• Social Science Atlases\n• Drawing &amp; Art Materials\n• Physical Education Guides</string>
+    <string name="story_books_title">Story Books &amp; Literature</string>
+    <string name="story_books_items">• Panchatantra Stories\n• Jataka Tales\n• Biographies of Great Leaders\n• Kannada Literature\n• Children\'s Magazines (Balamangala, etc.)\n• Moral Story Collections\n• Folk Tales of Karnataka</string>
+    <string name="class_ref_title">Class-wise Reference Section</string>
+    <string name="class_1_5_books">• Class 1-5: Picture Books, Alphabet Charts, Basic Stories</string>
+    <string name="class_6_7_books">• Class 6-7: Beginner Science, History Stories, Grammar</string>
+    <string name="class_8_10_books">• Class 8-10: Advanced Mathematics, Competitive Exam Guides, English Classics</string>
+    <string name="hygiene_items_list">• Clean Drinking Water Facility\n• Separate Toilets for Boys and Girls\n• Hand Wash Basin\n• Soap and Hand Sanitizer\n• Dustbins in Every Classroom\n• Regular Classroom Cleaning\n• Clean Playground Area\n• Waste Disposal System\n• First Aid Box\n• Proper Ventilation in Classrooms\n• Clean Mid-Day Meal Area\n• Sanitary Napkin Disposal Unit\n• Washroom Cleaning Staff\n• Drainage Facility\n• Clean School Campus\n• Awareness Posters on Hygiene\n• Health Checkup Facility\n• RO Water Purifier\n• Regular Pest Control\n• Hygiene Monitoring Committee</string>
+
+    <string name="view_feedbacks">View Feedbacks</string>
+
+    <!-- Meal Menu Strings -->
+    <string name="meal_mon">• Rice\n• Sambar\n• Boiled Egg\n(Time: 12:30 PM - 1:00 PM)\nVeg: Carrot, Beans, Tomato, Onion</string>
+    <string name="meal_tue">• Vegetable Khichdi\n• Chutney\n(Time: 12:30 PM - 1:00 PM)\nVeg: Potato, Green Peas, Carrot</string>
+    <string name="meal_wed">• Rice\n• Vegetable Sambar\n• Curd\n(Time: 12:30 PM - 1:00 PM)\nVeg: Drumstick, Brinjal, Tomato</string>
+    <string name="meal_thu">• Bisibele Bath\n(Time: 12:30 PM - 1:00 PM)\nVeg: Beans, Carrot, Capsicum</string>
+    <string name="meal_fri">• Rice\n• Dal\n• Palya\n(Time: 12:30 PM - 1:00 PM)\nVeg: Cabbage, Beetroot, Onion</string>
+    <string name="meal_sat">• Vegetable Pulav\n• Raitha\n(Time: 12:30 PM - 1:00 PM)\nVeg: Carrot, Peas, Beans, Cucumber</string>
+
+    <string name="day_mon">Monday</string>
+    <string name="day_tue">Tuesday</string>
+    <string name="day_wed">Wednesday</string>
+    <string name="day_thu">Thursday</string>
+    <string name="day_fri">Friday</string>
+    <string name="day_sat">Saturday</string>
+
+    <string name="student_1_name">Rohan Kumar</string>
+    <string name="student_1_ach">Winner of Inter-school 100m Dash</string>
+    <string name="student_2_name">Priya S.</string>
+    <string name="student_2_ach">Student of the Week - Science Project</string>
+    <string name="student_3_name">Akash V.</string>
+    <string name="student_3_ach">Perfect Attendance in June</string>
+
+    <string-array name="user_roles">
+        <item>Student</item>
+        <item>Parent</item>
+        <item>Teacher</item>
+    </string-array>
+
+    <string name="meal_milk">10:00 AM: Milk</string>
+    <string name="meal_egg">Egg (Special)</string>
+    <string name="update_meal_title">Update Daily Meal Photo</string>
+    <string name="btn_capture">Capture Photo</string>
+    <string name="btn_upload">Upload to Server</string>
+    <string name="weekly_meal_title">Weekly Meal Menu (PM Poshan)</string>
+    <string name="menu_details_label">Menu Details</string>
+    <string name="meal_footer_note">* Milk is served daily at 10:00 AM.\n* Eggs are served on Tuesday, Thursday, and Saturday.</string>
+
+    <!-- Missing Timetable Strings Added Below -->
+    <string name="timetable_title">Government School Timetable</string>
+    <string name="general_timings">General School Timings</string>
+    <string name="time_label">Time</string>
+    <string name="activity_label">Activity</string>
+    <string name="morning_assembly">Morning Assembly</string>
+    <string name="short_break">Short Break</string>
+    <string name="lunch_break">Lunch Break</string>
+    <string name="period_1st">1st Period</string>
+    <string name="period_2nd">2nd Period</string>
+    <string name="period_3rd">3rd Period</string>
+    <string name="period_4th">4th Period</string>
+    <string name="period_5th">5th Period</string>
+    <string name="period_6th">6th Period</string>
+    <string name="period_7th">7th Period</string>
+    <string name="class_wise_timetable">Class-wise Timetable</string>
+    <string name="select_class_hint">Select Class</string>
+    <string name="day_label">Day</string>
+</resources>

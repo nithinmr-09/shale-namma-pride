@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFDE7">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Today's Menu Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="2dp"
+            android:layout_marginBottom="24dp"
+            app:cardBackgroundColor="#FFF3E0">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="24dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/today_menu"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:textColor="#5D4037"
+                    android:layout_marginBottom="16dp" />
+
+                <TextView
+                    android:id="@+id/tvTodayItems"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• ..."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="10dp"
+                    android:textColor="#4E342E" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/weekly_meal_title"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#2E7D32"
+            android:layout_marginBottom="12dp"
+            android:layout_marginStart="4dp"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp">
+
+            <TableLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:stretchColumns="1"
+                android:padding="8dp">
+
+                <TableRow android:background="#E8F5E9" android:padding="12dp">
+                    <TextView android:text="@string/day_label" android:textStyle="bold" android:padding="8dp" android:textColor="#1B5E20"/>
+                    <TextView android:text="@string/menu_details_label" android:textStyle="bold" android:padding="8dp" android:textColor="#1B5E20"/>
+                </TableRow>
+
+                <View android:layout_height="1dp" android:background="#DDDDDD"/>
+
+                <TableRow android:padding="8dp">
+                    <TextView android:text="Mon" android:textStyle="bold" android:padding="8dp"/>
+                    <TextView android:text="@string/meal_mon" android:padding="8dp" android:textSize="13sp"/>
+                </TableRow>
+                <TableRow android:padding="8dp" android:background="#F5F5F5">
+                    <TextView android:text="Tue" android:textStyle="bold" android:padding="8dp"/>
+                    <TextView android:text="@string/meal_tue" android:padding="8dp" android:textSize="13sp"/>
+                </TableRow>
+                <TableRow android:padding="8dp">
+                    <TextView android:text="Wed" android:textStyle="bold" android:padding="8dp"/>
+                    <TextView android:text="@string/meal_wed" android:padding="8dp" android:textSize="13sp"/>
+                </TableRow>
+                <TableRow android:padding="8dp" android:background="#F5F5F5">
+                    <TextView android:text="Thu" android:textStyle="bold" android:padding="8dp"/>
+                    <TextView android:text="@string/meal_thu" android:padding="8dp" android:textSize="13sp"/>
+                </TableRow>
+                <TableRow android:padding="8dp">
+                    <TextView android:text="Fri" android:textStyle="bold" android:padding="8dp"/>
+                    <TextView android:text="@string/meal_fri" android:padding="8dp" android:textSize="13sp"/>
+                </TableRow>
+                <TableRow android:padding="8dp" android:background="#F5F5F5">
+                    <TextView android:text="Sat" android:textStyle="bold" android:padding="8dp"/>
+                    <TextView android:text="@string/meal_sat" android:padding="8dp" android:textSize="13sp"/>
+                </TableRow>
+            </TableLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/meal_footer_note"
+            android:textSize="12sp"
+            android:layout_marginTop="16dp"
+            android:textColor="#757575"
+            android:fontStyle="italic"/>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
